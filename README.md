@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Sri Ramaanuja Dasan — AI/ML Engineer" />
+<img src="./assets/header.svg" width="100%" alt="Sri Ramaanuja Dasan — Forward Deployed Engineering and Applied AI" />
 
 </div>
 
 <br/>
 
-Second-year **B.E. CSE** (Chennai) who ships AI that reaches real users. I measure design
-decisions against benchmarks and held-out sets, and I care about systems that stay
-**reviewable and reversible**. Long game: founding my own company.
+I’m a second-year **B.E. Computer Science and Engineering** student in Chennai, focused on **forward-deployed engineering, applied AI, and ML systems**. I build for real workflows and check the result with benchmarks, reference implementations, and failure cases.
 
 <div align="center">
 
@@ -20,10 +18,13 @@ decisions against benchmarks and held-out sets, and I care about systems that st
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**RAWRS**](https://github.com/winvinayainfosystemsindia/RAWRS---V1) | PDFs → accessible DOCX for blind readers; ~3h → 10–20 min | Qwen2.5-VL · FastAPI · Surya OCR · React |
+| [**RAWRS**](https://github.com/winvinayainfosystemsindia/RAWRS---V1) | Built during my WinVinaya internship. One academic PDF went from about 3 hours to 10–20 minutes of remediation. | Qwen2.5-VL · FastAPI · OCR · React |
+| [**Teekay**](https://www.teekaynonwoven.com/catalogue/) | Shipped a 45-item catalogue and self-serve admin for a manufacturing client. | Astro · TypeScript · Cloudflare |
 | [**Thadam**](https://github.com/SomeNobody21112/Thadam) | Audit-lead risk scoring over 476,781 lifecycle events | Sentence Transformers · lifelines · scikit-learn |
-| [**ICHNOVA**](https://github.com/SomeNobody21112/ICHNOVA) | Blind radio-signal decoder, 30/30 held-out, 0 false accepts | NumPy · SciPy · Viterbi · React 19 |
+| [**ICHNOVA**](https://github.com/SomeNobody21112/ICHNOVA) | Blind radio decoder tested on real broadcasts. A reliability check withheld 52 of 54 wrong payloads on synthetic Doppler captures. | NumPy · SciPy · Viterbi · React 19 |
 | [**llama.cpp** #30630](https://github.com/ggml-org/llama.cpp/pull/30630) | NumPy Q1_0/Q2_0 GGUF quantization — merged | Python · gguf-py · C reference parity |
+
+[Résumé PDF](https://somenobody21112.github.io/assets/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/sri-ramaanuja-dasan/)
 
 ### Toolkit
 
