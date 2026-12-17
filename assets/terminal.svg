@@ -23,7 +23,7 @@
     <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="2.5s" fill="freeze"/>
       <text x="26" y="238"><tspan fill="#5c5a56">30630</tspan><tspan fill="#8f8b84" dx="12">llama.cpp — Q1_0/Q2_0 gguf-py</tspan><tspan fill="#ece9e3" dx="12">✓ merged</tspan></text></g>
     <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="2.8s" fill="freeze"/>
-      <text x="26" y="264" fill="#8f8b84">1296 tests · 476,781 events · 30/30 signals · 0 false accepts</text></g>
+      <text x="26" y="264" fill="#8f8b84">66/66 quant checks · 476,781 events · 52/54 withheld in Doppler tests</text></g>
     <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="3.1s" fill="freeze"/>
       <text x="26" y="300"><tspan fill="#5c5a56">➜  ~</tspan></text>
       <rect x="72" y="289" width="9" height="15" fill="#ece9e3"><animate attributeName="opacity" values="1;1;0;0" dur="1.05s" begin="3.4s" repeatCount="indefinite"/></rect></g>
